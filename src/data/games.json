@@ -1,0 +1,3011 @@
+{
+  "username": "doogly",
+  "fetchedAt": "2026-06-11T00:05:35.545Z",
+  "games": [
+    {
+      "id": "68448",
+      "itemType": "boardgame",
+      "name": "7 Wonders",
+      "thumbnail": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__small/img/BUOso8b0M1aUOkU80FWlhE8uuxc=/fit-in/200x150/filters:strip_icc()/pic7149798.jpg",
+      "yearPublished": 2010,
+      "minPlayers": 2,
+      "maxPlayers": 7,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.66198,
+      "bayesAverage": 7.54803,
+      "averageWeight": 2.3142,
+      "numWeights": 5541,
+      "mechanics": [
+        "Closed Drafting",
+        "End Game Bonuses",
+        "Hand Management",
+        "Melding and Splaying",
+        "Multi-Use Cards",
+        "Neighbor Scope",
+        "Once-Per-Game Abilities",
+        "Score-and-Reset Game",
+        "Set Collection",
+        "Simultaneous Action Selection",
+        "Tags",
+        "Tech Trees / Tech Tracks",
+        "Variable Player Powers",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Ancient",
+        "Card Game",
+        "City Building",
+        "Civilization",
+        "Economic"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Best",
+        "6": "Recommended",
+        "7": "Recommended",
+        "7+": "Not Recommended"
+      }
+    },
+    {
+      "id": "173346",
+      "itemType": "boardgame",
+      "name": "7 Wonders Duel",
+      "thumbnail": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__small/img/gV1-ckZSIC-dCxxpq1Y7GmPITzQ=/fit-in/200x150/filters:strip_icc()/pic2576399.jpg",
+      "yearPublished": 2015,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 8.07619,
+      "bayesAverage": 7.95136,
+      "averageWeight": 2.2274,
+      "numWeights": 3435,
+      "mechanics": [
+        "End Game Bonuses",
+        "Income",
+        "Melding and Splaying",
+        "Modular Board",
+        "Multi-Use Cards",
+        "Once-Per-Game Abilities",
+        "Open Drafting",
+        "Score-and-Reset Game",
+        "Set Collection",
+        "Sudden Death Ending",
+        "Tags",
+        "Tech Trees / Tech Tracks",
+        "Track Movement",
+        "Tug of War",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Ancient",
+        "Card Game",
+        "City Building",
+        "Civilization",
+        "Economic"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "230802",
+      "itemType": "boardgame",
+      "name": "Azul",
+      "thumbnail": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__small/img/ccsXKrdGJw-YSClWwzVUwk5Nh9Y=/fit-in/200x150/filters:strip_icc()/pic6973671.png",
+      "yearPublished": 2017,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 45,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "average": 7.71438,
+      "bayesAverage": 7.60516,
+      "averageWeight": 1.7727,
+      "numWeights": 2934,
+      "mechanics": [
+        "Chaining",
+        "End Game Bonuses",
+        "Grid Coverage",
+        "Open Drafting",
+        "Pattern Building",
+        "Set Collection",
+        "Square Grid",
+        "Tile Placement",
+        "Turn Order: Claim Action"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Renaissance"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Recommended",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "27225",
+      "itemType": "boardgame",
+      "name": "Bananagrams",
+      "thumbnail": "https://cf.geekdo-images.com/1QjYPI4bXx4OUMJPlrsNBA__small/img/nC_gG-4CYy7VBfYez2qSfTkU2ik=/fit-in/200x150/filters:strip_icc()/pic2463443.jpg",
+      "yearPublished": 2006,
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "playingTime": 15,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "average": 6.42621,
+      "bayesAverage": 6.22613,
+      "averageWeight": 1.2878,
+      "numWeights": 476,
+      "mechanics": [
+        "Race",
+        "Real-Time",
+        "Spelling",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Real-time",
+        "Word Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Best",
+        "5": "Best",
+        "6": "Recommended",
+        "7": "Not Recommended",
+        "8": "Not Recommended",
+        "8+": "Not Recommended"
+      }
+    },
+    {
+      "id": "10547",
+      "itemType": "boardgame",
+      "name": "Betrayal at House on the Hill",
+      "thumbnail": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__small/img/EDOmDbRhLy4za2PHkJ5IbhNxZmk=/fit-in/200x150/filters:strip_icc()/pic5146864.png",
+      "yearPublished": 2004,
+      "minPlayers": 3,
+      "maxPlayers": 6,
+      "playingTime": 60,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "average": 7.00806,
+      "bayesAverage": 6.7858,
+      "averageWeight": 2.3978,
+      "numWeights": 2089,
+      "mechanics": [
+        "Dice Rolling",
+        "Map Addition",
+        "Modular Board",
+        "Player Elimination",
+        "Role Playing",
+        "Storytelling",
+        "Team-Based Game",
+        "Traitor Game",
+        "Variable Player Powers"
+      ],
+      "categories": [
+        "Adventure",
+        "Exploration",
+        "Horror"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Recommended",
+        "5": "Best",
+        "6": "Best",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "198452",
+      "itemType": "boardgameexpansion",
+      "name": "Betrayal at House on the Hill: Widow's Walk",
+      "thumbnail": "https://cf.geekdo-images.com/uFaPB9DYs2FUqQepaugnwg__small/img/z6z8daUO8zqOVFLyrNmgDEkX9aU=/fit-in/200x150/filters:strip_icc()/pic4084221.jpg",
+      "yearPublished": 2016,
+      "minPlayers": 3,
+      "maxPlayers": 6,
+      "playingTime": 0,
+      "minPlayTime": 60,
+      "maxPlayTime": 0,
+      "average": 7.43224,
+      "bayesAverage": 6.65949,
+      "averageWeight": 2.7692,
+      "numWeights": 52,
+      "mechanics": [
+        "Cooperative Game",
+        "Dice Rolling",
+        "Modular Board",
+        "Player Elimination",
+        "Role Playing",
+        "Storytelling",
+        "Team-Based Game",
+        "Variable Player Powers"
+      ],
+      "categories": [
+        "Expansion for Base-game",
+        "Adventure",
+        "Exploration",
+        "Horror"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Best",
+        "6": "Best",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "2453",
+      "itemType": "boardgame",
+      "name": "Blokus",
+      "thumbnail": "https://cf.geekdo-images.com/96YA5wUJDxtPkmPxemr5Qg__small/img/EBt2y7Awj5djyo185R7g6FV3P9g=/fit-in/200x150/filters:strip_icc()/pic2197702.jpg",
+      "yearPublished": 2000,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 6.8598,
+      "bayesAverage": 6.70772,
+      "averageWeight": 1.7298,
+      "numWeights": 1736,
+      "mechanics": [
+        "Chaining",
+        "Enclosure",
+        "Grid Coverage",
+        "Hand Management",
+        "Player Elimination",
+        "Square Grid",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Not Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "224517",
+      "itemType": "boardgame",
+      "name": "Brass: Birmingham",
+      "thumbnail": "https://cf.geekdo-images.com/x3zxjr-Vw5iU4yDPg70Jgw__small/img/o18rjEemoWaVru9Y2TyPwuIaRfE=/fit-in/200x150/filters:strip_icc()/pic3490053.jpg",
+      "yearPublished": 2018,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 120,
+      "minPlayTime": 60,
+      "maxPlayTime": 120,
+      "average": 8.56391,
+      "bayesAverage": 8.39364,
+      "averageWeight": 3.8623,
+      "numWeights": 2875,
+      "mechanics": [
+        "Chaining",
+        "End Game Bonuses",
+        "Hand Management",
+        "Income",
+        "Loans",
+        "Market",
+        "Multi-Use Cards",
+        "Network and Route Building",
+        "Ownership",
+        "Tags",
+        "Tech Trees / Tech Tracks",
+        "Tile Placement",
+        "Turn Order: Stat-Based",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Age of Reason",
+        "Economic",
+        "Industry / Manufacturing",
+        "Post-Napoleonic",
+        "Trains",
+        "Transportation"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "822",
+      "itemType": "boardgame",
+      "name": "Carcassonne",
+      "thumbnail": "https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__small/img/oEEslN-EGqh82sNI6Aj4_MFXYg0=/fit-in/200x150/filters:strip_icc()/pic8621446.jpg",
+      "yearPublished": 2000,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 45,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "average": 7.4164,
+      "bayesAverage": 7.29864,
+      "averageWeight": 1.8847,
+      "numWeights": 8644,
+      "mechanics": [
+        "Area Majority / Influence",
+        "Enclosure",
+        "Kill Steal",
+        "Map Addition",
+        "Pattern Building",
+        "Square Grid",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Medieval",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Best",
+        "4": "Recommended",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "2993",
+      "itemType": "boardgameexpansion",
+      "name": "Carcassonne: Inns & Cathedrals",
+      "thumbnail": "https://cf.geekdo-images.com/9W3DkpIZwD-CrQrzfewG1Q__small/img/1PH0tUSpC04Gdfpv40r5jC-PP_8=/fit-in/200x150/filters:strip_icc()/pic9210962.jpg",
+      "yearPublished": 2002,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 60,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "average": 7.6449,
+      "bayesAverage": 7.3935,
+      "averageWeight": 1.9265,
+      "numWeights": 1402,
+      "mechanics": [
+        "Area Majority / Influence",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Expansion for Base-game",
+        "City Building",
+        "Medieval",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Best",
+        "4": "Recommended",
+        "5": "Recommended",
+        "6": "Not Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "5405",
+      "itemType": "boardgameexpansion",
+      "name": "Carcassonne: Traders & Builders",
+      "thumbnail": "https://cf.geekdo-images.com/LdZAiFV2C7moJs9D2ZuxRA__small/img/uJf7v4EUj0whsgx1SKLyTBS0dSg=/fit-in/200x150/filters:strip_icc()/pic9210963.jpg",
+      "yearPublished": 2003,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 60,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "average": 7.623,
+      "bayesAverage": 7.32232,
+      "averageWeight": 2.0576,
+      "numWeights": 1077,
+      "mechanics": [
+        "Area Majority / Influence",
+        "Kill Steal",
+        "Set Collection",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Expansion for Base-game",
+        "City Building",
+        "Medieval",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Best",
+        "4": "Recommended",
+        "5": "Recommended",
+        "6": "Not Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "295947",
+      "itemType": "boardgame",
+      "name": "Cascadia",
+      "thumbnail": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__small/img/tVSFjSxYEcw7sKj3unIIQV8kxoc=/fit-in/200x150/filters:strip_icc()/pic5100691.jpg",
+      "yearPublished": 2021,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTime": 45,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "average": 7.88789,
+      "bayesAverage": 7.73424,
+      "averageWeight": 1.842,
+      "numWeights": 1582,
+      "mechanics": [
+        "End Game Bonuses",
+        "Hexagon Grid",
+        "Open Drafting",
+        "Pattern Building",
+        "Solo / Solitaire Game",
+        "Tile Placement",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Animals",
+        "Environmental"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Best",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "84876",
+      "itemType": "boardgame",
+      "name": "The Castles of Burgundy",
+      "thumbnail": "https://cf.geekdo-images.com/sH2YTQ10dHj1ibfS-KKtGA__small/img/f5zFXdTcH9RNY0iMNBppd8D-_r0=/fit-in/200x150/filters:strip_icc()/pic8745814.jpg",
+      "yearPublished": 2011,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 90,
+      "minPlayTime": 30,
+      "maxPlayTime": 90,
+      "average": 8.1619,
+      "bayesAverage": 8.03231,
+      "averageWeight": 2.9706,
+      "numWeights": 3162,
+      "mechanics": [
+        "Delayed Purchase",
+        "Dice Rolling",
+        "End Game Bonuses",
+        "Grid Coverage",
+        "Hexagon Grid",
+        "Open Drafting",
+        "Pattern Building",
+        "Tile Placement",
+        "Track Movement",
+        "Turn Order: Stat-Based",
+        "Variable Set-up",
+        "Worker Placement with Dice Workers"
+      ],
+      "categories": [
+        "Animals",
+        "Dice",
+        "Medieval",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Recommended",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "383789",
+      "itemType": "boardgame",
+      "name": "CDSK",
+      "thumbnail": "https://cf.geekdo-images.com/uC3jgaZAxm0i5LUR3LE62w__small/img/t8Yu-IBk6U1u6FfbuE9xvX4om3M=/fit-in/200x150/filters:strip_icc()/pic7468736.png",
+      "yearPublished": 2023,
+      "minPlayers": 2,
+      "maxPlayers": 16,
+      "playingTime": 45,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "average": 7.14476,
+      "bayesAverage": 5.75803,
+      "averageWeight": 1,
+      "numWeights": 11,
+      "mechanics": [
+        "Push Your Luck",
+        "Team-Based Game",
+        "Track Movement"
+      ],
+      "categories": [
+        "Trivia"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "6": "Recommended",
+        "7": "Recommended",
+        "8": "Recommended",
+        "9": "Recommended",
+        "10": "Recommended",
+        "11": "Recommended",
+        "12": "Recommended",
+        "13": "Recommended",
+        "14": "Recommended",
+        "15": "Recommended",
+        "16": "Recommended",
+        "16+": "Not Recommended"
+      }
+    },
+    {
+      "id": "1294",
+      "itemType": "boardgame",
+      "name": "Clue",
+      "thumbnail": "https://cf.geekdo-images.com/wNcbhLJGGjakYjjm1gV_kQ__small/img/yaeAeMVffkAZEjgYs0DvT4Zk2z0=/fit-in/200x150/filters:strip_icc()/pic7563466.png",
+      "yearPublished": 1949,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 45,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "average": 5.68562,
+      "bayesAverage": 5.57374,
+      "averageWeight": 1.6419,
+      "numWeights": 1332,
+      "mechanics": [
+        "Deduction",
+        "Grid Movement",
+        "Memory",
+        "Roll / Spin and Move",
+        "Square Grid"
+      ],
+      "categories": [
+        "Deduction",
+        "Movies / TV / Radio theme",
+        "Murder / Mystery"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Best",
+        "6": "Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "178900",
+      "itemType": "boardgame",
+      "name": "Codenames",
+      "thumbnail": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__small/img/1iZav_8ZqurrDbvkZA9GcFhB5x0=/fit-in/200x150/filters:strip_icc()/pic8907965.jpg",
+      "yearPublished": 2015,
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "playingTime": 15,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "average": 7.52437,
+      "bayesAverage": 7.42797,
+      "averageWeight": 1.2548,
+      "numWeights": 2590,
+      "mechanics": [
+        "Communication Limits",
+        "Deduction",
+        "Memory",
+        "Race",
+        "Team-Based Game"
+      ],
+      "categories": [
+        "Card Game",
+        "Deduction",
+        "Party Game",
+        "Spies / Secret Agents",
+        "Word Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Not Recommended",
+        "4": "Recommended",
+        "5": "Recommended",
+        "6": "Best",
+        "7": "Recommended",
+        "8": "Best",
+        "8+": "Recommended"
+      }
+    },
+    {
+      "id": "224037",
+      "itemType": "boardgame",
+      "name": "Codenames: Duet",
+      "thumbnail": "https://cf.geekdo-images.com/VG31TvBpKngZ8ztV-N4Dcg__small/img/FW3sD3Ci-5t07QceD_q1r6Wnrzw=/fit-in/200x150/filters:strip_icc()/pic8911183.png",
+      "yearPublished": 2017,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "average": 7.40712,
+      "bayesAverage": 7.23273,
+      "averageWeight": 1.3594,
+      "numWeights": 512,
+      "mechanics": [
+        "Communication Limits",
+        "Cooperative Game",
+        "Memory"
+      ],
+      "categories": [
+        "Card Game",
+        "Deduction",
+        "Spies / Secret Agents",
+        "Word Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "124361",
+      "itemType": "boardgame",
+      "name": "Concordia",
+      "thumbnail": "https://cf.geekdo-images.com/CzwSm8i7tkLz6cBnrILZBg__small/img/ESPSltYYSFK-aJw6jOTdQrJGpOc=/fit-in/200x150/filters:strip_icc()/pic3453267.jpg",
+      "yearPublished": 2013,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 100,
+      "minPlayTime": 100,
+      "maxPlayTime": 100,
+      "average": 8.07639,
+      "bayesAverage": 7.92513,
+      "averageWeight": 2.9865,
+      "numWeights": 1775,
+      "mechanics": [
+        "Action Retrieval",
+        "Advantage Token",
+        "Auction: Dutch",
+        "Deck, Bag, and Pool Building",
+        "End Game Bonuses",
+        "Hand Management",
+        "Hidden Victory Points",
+        "Investment",
+        "Movement Points",
+        "Network and Route Building",
+        "Open Drafting",
+        "Point to Point Movement",
+        "Set Collection",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Ancient",
+        "Economic",
+        "Nautical"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "39463",
+      "itemType": "boardgame",
+      "name": "Cosmic Encounter",
+      "thumbnail": "https://cf.geekdo-images.com/S8cE-Ld7XP5sVz-upKJ-Bg__small/img/gE--xqnuor4bft2J361zxJJGCjM=/fit-in/200x150/filters:strip_icc()/pic1521633.jpg",
+      "yearPublished": 2008,
+      "minPlayers": 3,
+      "maxPlayers": 5,
+      "playingTime": 120,
+      "minPlayTime": 60,
+      "maxPlayTime": 120,
+      "average": 7.50707,
+      "bayesAverage": 7.31427,
+      "averageWeight": 2.5816,
+      "numWeights": 1482,
+      "mechanics": [
+        "Alliances",
+        "Card Play Conflict Resolution",
+        "Hand Management",
+        "Interrupts",
+        "Negotiation",
+        "Prisoner's Dilemma",
+        "Race",
+        "Simultaneous Action Selection",
+        "Take That",
+        "Trading",
+        "Variable Player Powers"
+      ],
+      "categories": [
+        "Bluffing",
+        "Negotiation",
+        "Science Fiction",
+        "Space Exploration"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Not Recommended",
+        "4": "Recommended",
+        "5": "Best",
+        "5+": "Recommended"
+      }
+    },
+    {
+      "id": "2398",
+      "itemType": "boardgame",
+      "name": "Cribbage",
+      "thumbnail": "https://cf.geekdo-images.com/EHTu2qG_Nr52NrNMzv_bXw__small/img/tjDba3XVIJFy1OiwX_TFMulO5To=/fit-in/200x150/filters:strip_icc()/pic121093.jpg",
+      "yearPublished": 1630,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.125,
+      "bayesAverage": 6.80269,
+      "averageWeight": 2.5155,
+      "numWeights": 838,
+      "mechanics": [
+        "Hand Management",
+        "Race",
+        "Score-and-Reset Game",
+        "Turn Order: Progressive"
+      ],
+      "categories": [
+        "Card Game",
+        "Number"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Recommended",
+        "4": "Recommended",
+        "5": "Not Recommended",
+        "6": "Not Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "36218",
+      "itemType": "boardgame",
+      "name": "Dominion",
+      "thumbnail": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__small/img/B2u2ghwlmI_qsUtCwuvcbnBcIqU=/fit-in/200x150/filters:strip_icc()/pic394356.jpg",
+      "yearPublished": 2008,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.59754,
+      "bayesAverage": 7.47398,
+      "averageWeight": 2.3444,
+      "numWeights": 5355,
+      "mechanics": [
+        "Deck, Bag, and Pool Building",
+        "Delayed Purchase",
+        "Hand Management",
+        "Open Drafting",
+        "Take That",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Card Game",
+        "Medieval"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "104557",
+      "itemType": "boardgameexpansion",
+      "name": "Dominion: Hinterlands",
+      "thumbnail": "https://cf.geekdo-images.com/J6mcvuL1AbP3n5B-hqH3ng__small/img/Ti_hqI1AdEMzsCHHW3xVVB3PEz0=/fit-in/200x150/filters:strip_icc()/pic1077695.jpg",
+      "yearPublished": 2011,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.93037,
+      "bayesAverage": 7.24484,
+      "averageWeight": 2.5381,
+      "numWeights": 223,
+      "mechanics": [
+        "Deck, Bag, and Pool Building",
+        "Delayed Purchase",
+        "Hand Management",
+        "Open Drafting"
+      ],
+      "categories": [
+        "Card Game",
+        "Expansion for Base-game",
+        "Medieval"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "40834",
+      "itemType": "boardgame",
+      "name": "Dominion: Intrigue",
+      "thumbnail": "https://cf.geekdo-images.com/OGOmpi0GgwOwH2y28QgkuA__small/img/jnSHqOXWLN3PfdpCtnfjf44oTsA=/fit-in/200x150/filters:strip_icc()/pic460011.jpg",
+      "yearPublished": 2009,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.68596,
+      "bayesAverage": 7.50095,
+      "averageWeight": 2.4108,
+      "numWeights": 1395,
+      "mechanics": [
+        "Deck, Bag, and Pool Building",
+        "Delayed Purchase",
+        "Hand Management",
+        "Open Drafting",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Card Game",
+        "Medieval"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "5": "Not Recommended",
+        "6": "Not Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "66690",
+      "itemType": "boardgameexpansion",
+      "name": "Dominion: Prosperity",
+      "thumbnail": "https://cf.geekdo-images.com/fEawLvevkxPv9AQ3mSiwVQ__small/img/sjhU3XIXbxzrphkW5UGP2ZMuNMU=/fit-in/200x150/filters:strip_icc()/pic1747320.jpg",
+      "yearPublished": 2010,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 8.2211,
+      "bayesAverage": 7.81556,
+      "averageWeight": 2.4724,
+      "numWeights": 525,
+      "mechanics": [
+        "Deck, Bag, and Pool Building",
+        "Delayed Purchase",
+        "Hand Management",
+        "Open Drafting"
+      ],
+      "categories": [
+        "Card Game",
+        "Expansion for Base-game",
+        "Medieval"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "51811",
+      "itemType": "boardgameexpansion",
+      "name": "Dominion: Seaside",
+      "thumbnail": "https://cf.geekdo-images.com/n1_bOankhLYghTFscRAG8A__small/img/0MteLi-LAm8AwqbIzj_GD7gmRS4=/fit-in/200x150/filters:strip_icc()/pic543471.jpg",
+      "yearPublished": 2009,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 8.01389,
+      "bayesAverage": 7.65036,
+      "averageWeight": 2.4912,
+      "numWeights": 680,
+      "mechanics": [
+        "Deck, Bag, and Pool Building",
+        "Delayed Purchase",
+        "Hand Management",
+        "Open Drafting"
+      ],
+      "categories": [
+        "Card Game",
+        "Expansion for Base-game",
+        "Medieval",
+        "Nautical"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "148203",
+      "itemType": "boardgame",
+      "name": "Dutch Blitz",
+      "thumbnail": "https://cf.geekdo-images.com/ipuSaHTjxDpXAee-3vttiA__small/img/jw5BDMVYqffzOcB4F_MU2XC4BRI=/fit-in/200x150/filters:strip_icc()/pic336418.jpg",
+      "yearPublished": 1960,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 15,
+      "minPlayTime": 1,
+      "maxPlayTime": 15,
+      "average": 6.79801,
+      "bayesAverage": 6.29686,
+      "averageWeight": 1.2403,
+      "numWeights": 129,
+      "mechanics": [
+        "Pattern Building",
+        "Race",
+        "Real-Time",
+        "Score-and-Reset Game",
+        "Speed Matching"
+      ],
+      "categories": [
+        "Card Game",
+        "Real-time"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Recommended"
+      }
+    },
+    {
+      "id": "282483",
+      "itemType": "boardgame",
+      "name": "Escape from Iron Gate",
+      "thumbnail": "https://cf.geekdo-images.com/bRxwzLt1CL8pIoYgL5wQBQ__small/img/QW29K8y2RSfeLml2UkE3fuF1ne8=/fit-in/200x150/filters:strip_icc()/pic4800602.jpg",
+      "yearPublished": 2019,
+      "minPlayers": 3,
+      "maxPlayers": 8,
+      "playingTime": 60,
+      "minPlayTime": 45,
+      "maxPlayTime": 60,
+      "average": 5.92703,
+      "bayesAverage": 5.51871,
+      "averageWeight": 1.4286,
+      "numWeights": 7,
+      "mechanics": [
+        "Acting",
+        "Dice Rolling",
+        "Hand Management",
+        "Line Drawing",
+        "Paper-and-Pencil",
+        "Set Collection",
+        "Trading"
+      ],
+      "categories": [
+        "Negotiation",
+        "Party Game",
+        "Puzzle"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Not Recommended",
+        "4": "Best",
+        "5": "Best",
+        "6": "Best",
+        "7": "Not Recommended",
+        "8": "Not Recommended",
+        "8+": "Not Recommended"
+      }
+    },
+    {
+      "id": "199792",
+      "itemType": "boardgame",
+      "name": "Everdell",
+      "thumbnail": "https://cf.geekdo-images.com/fjE7V5LNq31yVEW_yuqI-Q__small/img/Cf_mYxR_VvdjTEPXseSurni2JNI=/fit-in/200x150/filters:strip_icc()/pic3918905.png",
+      "yearPublished": 2018,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTime": 80,
+      "minPlayTime": 40,
+      "maxPlayTime": 80,
+      "average": 7.97981,
+      "bayesAverage": 7.80546,
+      "averageWeight": 2.8341,
+      "numWeights": 2049,
+      "mechanics": [
+        "Contracts",
+        "End Game Bonuses",
+        "Hand Management",
+        "Income",
+        "Open Drafting",
+        "Ownership",
+        "Set Collection",
+        "Solo / Solitaire Game",
+        "Tags",
+        "Variable Set-up",
+        "Worker Placement"
+      ],
+      "categories": [
+        "Animals",
+        "Card Game",
+        "City Building",
+        "Fantasy"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "425005",
+      "itemType": "boardgame",
+      "name": "Everdell Duo",
+      "thumbnail": "https://cf.geekdo-images.com/RRBAoLAweDVP3iJ7qeqQKw__small/img/zvhVpbsSBXoLr-vJLVExn7K_Cg0=/fit-in/200x150/filters:strip_icc()/pic8317636.png",
+      "yearPublished": 2025,
+      "minPlayers": 1,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.64555,
+      "bayesAverage": 6.51598,
+      "averageWeight": 2.7213,
+      "numWeights": 61,
+      "mechanics": [
+        "Contracts",
+        "Cooperative Game",
+        "Income",
+        "Open Drafting",
+        "Scenario / Mission / Campaign Game",
+        "Set Collection",
+        "Solo / Solitaire Game",
+        "Variable Set-up",
+        "Worker Placement"
+      ],
+      "categories": [
+        "Animals",
+        "Card Game",
+        "City Building",
+        "Fantasy"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "172225",
+      "itemType": "boardgame",
+      "name": "Exploding Kittens",
+      "thumbnail": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__small/img/3tH4pIc1Udzkd0tXc6MgVQ59BC0=/fit-in/200x150/filters:strip_icc()/pic2691976.png",
+      "yearPublished": 2015,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 15,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "average": 6.06964,
+      "bayesAverage": 5.88683,
+      "averageWeight": 1.0802,
+      "numWeights": 1022,
+      "mechanics": [
+        "Hand Management",
+        "Hot Potato",
+        "Player Elimination",
+        "Push Your Luck",
+        "Set Collection",
+        "Take That"
+      ],
+      "categories": [
+        "Animals",
+        "Card Game",
+        "Comic Book / Strip",
+        "Humor"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Best",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "136063",
+      "itemType": "boardgame",
+      "name": "Forbidden Desert",
+      "thumbnail": "https://cf.geekdo-images.com/OU26qQZoHJodxSFKiR5IzA__small/img/eDUA8LpBqRjlzJWJYIsIenpF_rA=/fit-in/200x150/filters:strip_icc()/pic1528722.jpg",
+      "yearPublished": 2013,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 45,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "average": 7.05869,
+      "bayesAverage": 6.90996,
+      "averageWeight": 2.0412,
+      "numWeights": 995,
+      "mechanics": [
+        "Action Points",
+        "Bias",
+        "Cooperative Game",
+        "Grid Movement",
+        "Hand Management",
+        "Map Deformation",
+        "Modular Board",
+        "Pick-up and Deliver",
+        "Solo / Solitaire Game",
+        "Square Grid",
+        "Tile Placement",
+        "Variable Player Powers"
+      ],
+      "categories": [
+        "Adventure",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "65244",
+      "itemType": "boardgame",
+      "name": "Forbidden Island",
+      "thumbnail": "https://cf.geekdo-images.com/JgAkEBUaiHOsOS94iRMs2w__small/img/5aPR8-KMbgucI_XkPE2PJaMQQsg=/fit-in/200x150/filters:strip_icc()/pic646458.jpg",
+      "yearPublished": 2010,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 6.74922,
+      "bayesAverage": 6.63999,
+      "averageWeight": 1.7399,
+      "numWeights": 2295,
+      "mechanics": [
+        "Action Points",
+        "Cooperative Game",
+        "Events",
+        "Grid Movement",
+        "Hand Management",
+        "Map Reduction",
+        "Modular Board",
+        "Pick-up and Deliver",
+        "Set Collection",
+        "Solo / Solitaire Game",
+        "Square Grid",
+        "Tile Placement",
+        "Variable Player Powers"
+      ],
+      "categories": [
+        "Adventure",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "142296",
+      "itemType": "boardgame",
+      "name": "Funemployed",
+      "thumbnail": "https://cf.geekdo-images.com/o-fsLzEaCHcoAv3oxzOI_w__small/img/c40hqqP80E7K0mg7ysCBeW7K7gA=/fit-in/200x150/filters:strip_icc()/pic3558503.jpg",
+      "yearPublished": 2013,
+      "minPlayers": 3,
+      "maxPlayers": 20,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 6.60238,
+      "bayesAverage": 5.99007,
+      "averageWeight": 1.1481,
+      "numWeights": 54,
+      "mechanics": [
+        "Acting",
+        "Open Drafting",
+        "Player Judge",
+        "Role Playing",
+        "Storytelling"
+      ],
+      "categories": [
+        "Card Game",
+        "Educational",
+        "Humor",
+        "Party Game",
+        "Word Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Not Recommended",
+        "4": "Recommended",
+        "5": "Best",
+        "6": "Best",
+        "7": "Recommended",
+        "8": "Recommended",
+        "9": "Not Recommended",
+        "10": "Not Recommended",
+        "11": "Not Recommended",
+        "12": "Not Recommended",
+        "13": "Not Recommended",
+        "14": "Not Recommended",
+        "15": "Not Recommended",
+        "16": "Not Recommended",
+        "17": "Not Recommended",
+        "18": "Not Recommended",
+        "19": "Not Recommended",
+        "20": "Not Recommended",
+        "20+": "Not Recommended"
+      }
+    },
+    {
+      "id": "174430",
+      "itemType": "boardgame",
+      "name": "Gloomhaven",
+      "thumbnail": "https://cf.geekdo-images.com/sZYp_3BTDGjh2unaZfZmuA__small/img/veqFeP4d_3zNhFc3GNBkV95rBEQ=/fit-in/200x150/filters:strip_icc()/pic2437871.jpg",
+      "yearPublished": 2017,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTime": 120,
+      "minPlayTime": 60,
+      "maxPlayTime": 120,
+      "average": 8.53819,
+      "bayesAverage": 8.29597,
+      "averageWeight": 3.9192,
+      "numWeights": 2760,
+      "mechanics": [
+        "Action Queue",
+        "Action Retrieval",
+        "Campaign / Battle Card Driven",
+        "Card Play Conflict Resolution",
+        "Communication Limits",
+        "Cooperative Game",
+        "Critical Hits and Failures",
+        "Deck Construction",
+        "Grid Movement",
+        "Hand Management",
+        "Hexagon Grid",
+        "Legacy Game",
+        "Line of Sight",
+        "Modular Board",
+        "Multi-Use Cards",
+        "Narrative Choice / Paragraph",
+        "Once-Per-Game Abilities",
+        "Role Playing",
+        "Scenario / Mission / Campaign Game",
+        "Simultaneous Action Selection",
+        "Solo / Solitaire Game",
+        "Storytelling",
+        "Tags",
+        "Variable Player Powers"
+      ],
+      "categories": [
+        "Adventure",
+        "Exploration",
+        "Fantasy",
+        "Fighting",
+        "Miniatures"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "188",
+      "itemType": "boardgame",
+      "name": "Go",
+      "thumbnail": "https://cf.geekdo-images.com/6qAiZwWxSSKP2kFcA80cZg__small/img/COT5I3D_0dKWrSRHChb-SnQl3Zc=/fit-in/200x150/filters:strip_icc()/pic1728832.jpg",
+      "yearPublished": -2200,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 180,
+      "minPlayTime": 30,
+      "maxPlayTime": 180,
+      "average": 7.65701,
+      "bayesAverage": 7.30233,
+      "averageWeight": 3.9146,
+      "numWeights": 1698,
+      "mechanics": [
+        "Chaining",
+        "Enclosure",
+        "Pattern Building",
+        "Pattern Recognition",
+        "Square Grid"
+      ],
+      "categories": [
+        "Abstract Strategy"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "270293",
+      "itemType": "boardgame",
+      "name": "Gorinto",
+      "thumbnail": "https://cf.geekdo-images.com/PmNzEXa5jlsrzNL4l-X8-g__small/img/pClbt6-RN-boUh6Ptot4sCN15fQ=/fit-in/200x150/filters:strip_icc()/pic4943733.jpg",
+      "yearPublished": 2021,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTime": 60,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "average": 7.18808,
+      "bayesAverage": 6.03868,
+      "averageWeight": 1.9688,
+      "numWeights": 32,
+      "mechanics": [
+        "Pattern Recognition",
+        "Set Collection",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Abstract Strategy"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "98778",
+      "itemType": "boardgame",
+      "name": "Hanabi",
+      "thumbnail": "https://cf.geekdo-images.com/JDVksMwfcqoem1k_xtZrOA__small/img/amCeCcEKhYGbVtDvpvIMnu3qTg0=/fit-in/200x150/filters:strip_icc()/pic2007286.jpg",
+      "yearPublished": 2010,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 25,
+      "minPlayTime": 25,
+      "maxPlayTime": 25,
+      "average": 7.02846,
+      "bayesAverage": 6.92026,
+      "averageWeight": 1.6926,
+      "numWeights": 1815,
+      "mechanics": [
+        "Communication Limits",
+        "Cooperative Game",
+        "Hand Management",
+        "Memory",
+        "Ordering",
+        "Set Collection"
+      ],
+      "categories": [
+        "Card Game",
+        "Deduction",
+        "Memory"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "414317",
+      "itemType": "boardgame",
+      "name": "Harmonies",
+      "thumbnail": "https://cf.geekdo-images.com/A_XP2_VN3ugyqPhezowB_w__small/img/ln5eKAzhse2PIHvWn7bu-jiW_uk=/fit-in/200x150/filters:strip_icc()/pic8026369.png",
+      "yearPublished": 2024,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTime": 45,
+      "minPlayTime": 30,
+      "maxPlayTime": 45,
+      "average": 8.03026,
+      "bayesAverage": 7.75793,
+      "averageWeight": 2.0099,
+      "numWeights": 810,
+      "mechanics": [
+        "Chaining",
+        "Hexagon Grid",
+        "Open Drafting",
+        "Pattern Building",
+        "Set Collection",
+        "Solo / Solitaire Game",
+        "Tile Placement",
+        "Variable Player Powers"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Animals",
+        "Environmental",
+        "Puzzle"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Best",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "2655",
+      "itemType": "boardgame",
+      "name": "Hive",
+      "thumbnail": "https://cf.geekdo-images.com/fQe85tsBZoH6ibPnm1k1UA__small/img/8ULXa8v7095ohgXMMmNlCGrC7zU=/fit-in/200x150/filters:strip_icc()/pic791151.jpg",
+      "yearPublished": 2001,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 20,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "average": 7.31501,
+      "bayesAverage": 7.16638,
+      "averageWeight": 2.313,
+      "numWeights": 1898,
+      "mechanics": [
+        "Enclosure",
+        "Grid Movement",
+        "Hexagon Grid",
+        "Pattern Movement",
+        "Pieces as Map",
+        "Three Dimensional Movement",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Animals"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "367498",
+      "itemType": "boardgame",
+      "name": "Horizons of Spirit Island",
+      "thumbnail": "https://cf.geekdo-images.com/jQ9g8pqZZuchIX_Pv3bHRQ__small/img/jIVtfyieZGB3j6WkwZEo8yteeok=/fit-in/200x150/filters:strip_icc()/pic6972881.jpg",
+      "yearPublished": 2022,
+      "minPlayers": 1,
+      "maxPlayers": 3,
+      "playingTime": 120,
+      "minPlayTime": 90,
+      "maxPlayTime": 120,
+      "average": 8.12221,
+      "bayesAverage": 7.01982,
+      "averageWeight": 3.5616,
+      "numWeights": 146,
+      "mechanics": [
+        "Action Retrieval",
+        "Area Majority / Influence",
+        "Automatic Resource Growth",
+        "Campaign / Battle Card Driven",
+        "Cooperative Game",
+        "Events",
+        "Hand Management",
+        "Modular Board",
+        "Set Collection",
+        "Simultaneous Action Selection",
+        "Solo / Solitaire Game",
+        "Variable Player Powers",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Environmental",
+        "Fantasy",
+        "Fighting",
+        "Mythology",
+        "Renaissance",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Best",
+        "3": "Recommended",
+        "3+": "Not Recommended"
+      }
+    },
+    {
+      "id": "423404",
+      "itemType": "boardgame",
+      "name": "Hummingbirds",
+      "thumbnail": "https://cf.geekdo-images.com/MdNCcoko7ykIO6UXuDCaqA__small/img/dpOMFrPB9Y7bBBIqMeFMJ07zPQg=/fit-in/200x150/filters:strip_icc()/pic9068465.png",
+      "yearPublished": 2026,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 15,
+      "minPlayTime": 10,
+      "maxPlayTime": 15,
+      "average": 7.36097,
+      "bayesAverage": 5.60657,
+      "averageWeight": 1,
+      "numWeights": 1,
+      "mechanics": [
+        "Action Timer",
+        "Elapsed Real Time Ending",
+        "Memory"
+      ],
+      "categories": [
+        "Action / Dexterity",
+        "Animals",
+        "Memory",
+        "Real-time"
+      ],
+      "playerCountPoll": {
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended"
+      }
+    },
+    {
+      "id": "54043",
+      "itemType": "boardgame",
+      "name": "Jaipur",
+      "thumbnail": "https://cf.geekdo-images.com/_LTujSe_o16nvjDC-J0seA__small/img/82vhODfpxIT03BzW4NkisJ5Unzs=/fit-in/200x150/filters:strip_icc()/pic5100947.jpg",
+      "yearPublished": 2009,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.47904,
+      "bayesAverage": 7.36114,
+      "averageWeight": 1.4633,
+      "numWeights": 1895,
+      "mechanics": [
+        "End Game Bonuses",
+        "Hand Management",
+        "Hidden Victory Points",
+        "Market",
+        "Open Drafting",
+        "Race",
+        "Score-and-Reset Game",
+        "Set Collection",
+        "Sudden Death Ending",
+        "Turn Order: Progressive",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Arabian",
+        "Card Game",
+        "Economic"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "193042",
+      "itemType": "boardgame",
+      "name": "Junk Art",
+      "thumbnail": "https://cf.geekdo-images.com/5VDnpX_3ykgCjTJSmHdfCA__small/img/LLHF9t1MxB0m-NBe_C9cxAyIslA=/fit-in/200x150/filters:strip_icc()/pic2884509.jpg",
+      "yearPublished": 2016,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.34695,
+      "bayesAverage": 6.9066,
+      "averageWeight": 1.1947,
+      "numWeights": 113,
+      "mechanics": [
+        "Bingo",
+        "Hand Management",
+        "I Cut, You Choose",
+        "Score-and-Reset Game",
+        "Stacking and Balancing"
+      ],
+      "categories": [
+        "Action / Dexterity",
+        "Party Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Best",
+        "6": "Best",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "70323",
+      "itemType": "boardgame",
+      "name": "King of Tokyo",
+      "thumbnail": "https://cf.geekdo-images.com/m_RzXpHURC0_xLkvRSR_sw__small/img/OfgWmkGJj5BgOO0zFHEtP5CHfbU=/fit-in/200x150/filters:strip_icc()/pic3043734.jpg",
+      "yearPublished": 2011,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.11326,
+      "bayesAverage": 7.00788,
+      "averageWeight": 1.484,
+      "numWeights": 2944,
+      "mechanics": [
+        "Dice Rolling",
+        "Die Icon Resolution",
+        "King of the Hill",
+        "Open Drafting",
+        "Player Elimination",
+        "Push Your Luck",
+        "Re-rolling and Locking",
+        "Take That"
+      ],
+      "categories": [
+        "Dice",
+        "Fighting",
+        "Movies / TV / Radio theme",
+        "Science Fiction"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Best",
+        "6": "Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "204583",
+      "itemType": "boardgame",
+      "name": "Kingdomino",
+      "thumbnail": "https://cf.geekdo-images.com/c0m3gwZTcfKoLI63ASio8g__small/img/4p4Xydg0tze9UFcd6oUbCnVyxCw=/fit-in/200x150/filters:strip_icc()/pic8443569.png",
+      "yearPublished": 2016,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 25,
+      "minPlayTime": 15,
+      "maxPlayTime": 25,
+      "average": 7.28765,
+      "bayesAverage": 7.16894,
+      "averageWeight": 1.2409,
+      "numWeights": 1212,
+      "mechanics": [
+        "Enclosure",
+        "Open Drafting",
+        "Tile Placement",
+        "Turn Order: Claim Action"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Medieval",
+        "Puzzle",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "50",
+      "itemType": "boardgame",
+      "name": "Lost Cities",
+      "thumbnail": "https://cf.geekdo-images.com/AL5D-dXabY-Lk3PqIFk_0g__small/img/Q-76aN92M3OveMp26t7b0i7V-i4=/fit-in/200x150/filters:strip_icc()/pic4597095.jpg",
+      "yearPublished": 1999,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.25903,
+      "bayesAverage": 7.15284,
+      "averageWeight": 1.4745,
+      "numWeights": 3233,
+      "mechanics": [
+        "Hand Management",
+        "Melding and Splaying",
+        "Ordering",
+        "Push Your Luck",
+        "Score-and-Reset Game",
+        "Set Collection"
+      ],
+      "categories": [
+        "Card Game",
+        "Exploration",
+        "Number"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "129622",
+      "itemType": "boardgame",
+      "name": "Love Letter",
+      "thumbnail": "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__small/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg",
+      "yearPublished": 2012,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 20,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "average": 7.22615,
+      "bayesAverage": 7.12219,
+      "averageWeight": 1.1846,
+      "numWeights": 2952,
+      "mechanics": [
+        "Deduction",
+        "Hand Management",
+        "Player Elimination",
+        "Score-and-Reset Game",
+        "Take That"
+      ],
+      "categories": [
+        "Card Game",
+        "Deduction",
+        "Renaissance"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "11634",
+      "itemType": "boardgame",
+      "name": "Mexican Train",
+      "thumbnail": "https://cf.geekdo-images.com/VFt5NUiI65V-pYP-e7uNeg__small/img/UqXyaH9c8TDRvcsGZF2A5MkDroY=/fit-in/200x150/filters:strip_icc()/pic117397.jpg",
+      "yearPublished": 1994,
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "playingTime": 20,
+      "minPlayTime": 20,
+      "maxPlayTime": 20,
+      "average": 5.8356,
+      "bayesAverage": 5.65229,
+      "averageWeight": 1.2484,
+      "numWeights": 161,
+      "mechanics": [
+        "Tile Placement"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Trains"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "6": "Recommended",
+        "7": "Recommended",
+        "8": "Recommended",
+        "8+": "Not Recommended"
+      }
+    },
+    {
+      "id": "285533",
+      "itemType": "boardgame",
+      "name": "Miyabi",
+      "thumbnail": "https://cf.geekdo-images.com/J8joN18TM0gLZfIj6lYIog__small/img/FO9n1zMRh_T30cL9oj7dP8tajVE=/fit-in/200x150/filters:strip_icc()/pic4886005.jpg",
+      "yearPublished": 2019,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 45,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "average": 7.43327,
+      "bayesAverage": 6.36297,
+      "averageWeight": 2.0357,
+      "numWeights": 56,
+      "mechanics": [
+        "Grid Coverage",
+        "Layering",
+        "Open Drafting",
+        "Pattern Building",
+        "Set Collection",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Puzzle"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Best",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "1406",
+      "itemType": "boardgame",
+      "name": "Monopoly",
+      "thumbnail": "https://cf.geekdo-images.com/9nGoBZ0MRbi6rdH47sj2Qg__small/img/ezXcyEsHhS9iRxmuGe8SmiLLXlM=/fit-in/200x150/filters:strip_icc()/pic5786795.jpg",
+      "yearPublished": 1935,
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "playingTime": 180,
+      "minPlayTime": 60,
+      "maxPlayTime": 180,
+      "average": 4.36877,
+      "bayesAverage": 4.29396,
+      "averageWeight": 1.6185,
+      "numWeights": 2249,
+      "mechanics": [
+        "Auction / Bidding",
+        "Auction: English",
+        "Income",
+        "Loans",
+        "Lose a Turn",
+        "Ownership",
+        "Player Elimination",
+        "Roll / Spin and Move",
+        "Set Collection",
+        "Track Movement",
+        "Trading"
+      ],
+      "categories": [
+        "Economic"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "6": "Recommended",
+        "7": "Not Recommended",
+        "8": "Not Recommended",
+        "8+": "Not Recommended"
+      }
+    },
+    {
+      "id": "160477",
+      "itemType": "boardgame",
+      "name": "Onitama",
+      "thumbnail": "https://cf.geekdo-images.com/GJKuOCy5HGAYgVH_Rei5mA__small/img/Q3W4poMS4btD-HZLervgqbSCtmE=/fit-in/200x150/filters:strip_icc()/pic7070194.jpg",
+      "yearPublished": 2014,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 20,
+      "minPlayTime": 15,
+      "maxPlayTime": 20,
+      "average": 7.33692,
+      "bayesAverage": 7.13767,
+      "averageWeight": 1.659,
+      "numWeights": 434,
+      "mechanics": [
+        "Grid Movement",
+        "Hand Management",
+        "Pattern Movement",
+        "Square Grid",
+        "Static Capture"
+      ],
+      "categories": [
+        "Abstract Strategy"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "30549",
+      "itemType": "boardgame",
+      "name": "Pandemic",
+      "thumbnail": "https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__small/img/oqViRj6nVxK3m36NluTxU1PZkrk=/fit-in/200x150/filters:strip_icc()/pic1534148.jpg",
+      "yearPublished": 2008,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 45,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "average": 7.51309,
+      "bayesAverage": 7.40351,
+      "averageWeight": 2.3942,
+      "numWeights": 6301,
+      "mechanics": [
+        "Action Points",
+        "Chaining",
+        "Contracts",
+        "Cooperative Game",
+        "Events",
+        "Hand Management",
+        "Multi-Use Cards",
+        "Point to Point Movement",
+        "Set Collection",
+        "Simulation",
+        "Solo / Solitaire Game",
+        "Tags",
+        "Trading",
+        "Variable Player Powers",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Medical",
+        "Travel"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "2593",
+      "itemType": "boardgame",
+      "name": "Pass the Pigs",
+      "thumbnail": "https://cf.geekdo-images.com/blW_a3O5Md5bE1jFygJ6SA__small/img/s9q6W3Z7i4uW8x9CYZuL8wHzesE=/fit-in/200x150/filters:strip_icc()/pic697422.jpg",
+      "yearPublished": 1977,
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 5.50081,
+      "bayesAverage": 5.45164,
+      "averageWeight": 1.0671,
+      "numWeights": 462,
+      "mechanics": [
+        "Betting and Bluffing",
+        "Dice Rolling",
+        "Push Your Luck"
+      ],
+      "categories": [
+        "Animals",
+        "Dice",
+        "Party Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Best",
+        "6": "Recommended",
+        "7": "Recommended",
+        "8": "Recommended",
+        "9": "Not Recommended",
+        "10": "Not Recommended",
+        "10+": "Not Recommended"
+      }
+    },
+    {
+      "id": "163412",
+      "itemType": "boardgame",
+      "name": "Patchwork",
+      "thumbnail": "https://cf.geekdo-images.com/xNSaIHCKr_cc7Q2rQSSJPQ__small/img/9Kf3YKiVIJxd_EbqJEJFdlGfj7I=/fit-in/200x150/filters:strip_icc()/pic9273518.jpg",
+      "yearPublished": 2014,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 15,
+      "maxPlayTime": 30,
+      "average": 7.5787,
+      "bayesAverage": 7.472,
+      "averageWeight": 1.597,
+      "numWeights": 1913,
+      "mechanics": [
+        "Grid Coverage",
+        "Income",
+        "Open Drafting",
+        "Rondel",
+        "Square Grid",
+        "Tile Placement",
+        "Turn Order: Stat-Based",
+        "Turn Order: Time Track",
+        "Victory Points as a Resource"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Economic",
+        "Puzzle"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "3076",
+      "itemType": "boardgame",
+      "name": "Puerto Rico",
+      "thumbnail": "https://cf.geekdo-images.com/QFiIRd2kimaMqTyWsX0aUg__small/img/5fLo89ChZH6Wzukk36bhZ-EpBS0=/fit-in/200x150/filters:strip_icc()/pic158548.jpg",
+      "yearPublished": 2002,
+      "minPlayers": 3,
+      "maxPlayers": 5,
+      "playingTime": 150,
+      "minPlayTime": 90,
+      "maxPlayTime": 150,
+      "average": 7.89874,
+      "bayesAverage": 7.75259,
+      "averageWeight": 3.2665,
+      "numWeights": 6345,
+      "mechanics": [
+        "Action Drafting",
+        "End Game Bonuses",
+        "Follow",
+        "Hidden Victory Points",
+        "Increase Value of Unchosen Resources",
+        "Turn Order: Progressive",
+        "Variable Phase Order"
+      ],
+      "categories": [
+        "City Building",
+        "Economic",
+        "Farming"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "19370",
+      "itemType": "boardgame",
+      "name": "Quelf",
+      "thumbnail": "https://cf.geekdo-images.com/SfNSwt9FWMx3FHM5ljzicQ__small/img/ptsYJkAdBIcxLgDJTgGSFoZUs64=/fit-in/200x150/filters:strip_icc()/pic200936.jpg",
+      "yearPublished": 2005,
+      "minPlayers": 3,
+      "maxPlayers": 8,
+      "playingTime": 60,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "average": 5.24202,
+      "bayesAverage": 5.28365,
+      "averageWeight": 1.2705,
+      "numWeights": 122,
+      "mechanics": [
+        "Acting",
+        "Paper-and-Pencil",
+        "Singing",
+        "Storytelling"
+      ],
+      "categories": [
+        "Action / Dexterity",
+        "Humor",
+        "Party Game",
+        "Trivia"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Not Recommended",
+        "4": "Recommended",
+        "5": "Best",
+        "6": "Best",
+        "7": "Recommended",
+        "8": "Best",
+        "8+": "Best"
+      }
+    },
+    {
+      "id": "217372",
+      "itemType": "boardgame",
+      "name": "The Quest for El Dorado",
+      "thumbnail": "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__small/img/TB_X7b0PIfykfnI12rm3bt6rnGY=/fit-in/200x150/filters:strip_icc()/pic7945692.jpg",
+      "yearPublished": 2017,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 60,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "average": 7.71772,
+      "bayesAverage": 7.53723,
+      "averageWeight": 1.9416,
+      "numWeights": 839,
+      "mechanics": [
+        "Deck, Bag, and Pool Building",
+        "Delayed Purchase",
+        "Grid Movement",
+        "Hand Management",
+        "Hexagon Grid",
+        "Modular Board",
+        "Multi-Use Cards",
+        "Once-Per-Game Abilities",
+        "Open Drafting",
+        "Race",
+        "Resource to Move",
+        "Variable Set-up",
+        "Zone of Control"
+      ],
+      "categories": [
+        "Adventure",
+        "Exploration",
+        "Racing"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "41114",
+      "itemType": "boardgame",
+      "name": "The Resistance",
+      "thumbnail": "https://cf.geekdo-images.com/cAPTkL2BR3snLO71dkH8rw__small/img/5lDn1W82rlLXtVG7nPIYR9Orn-4=/fit-in/200x150/filters:strip_icc()/pic2576459.jpg",
+      "yearPublished": 2009,
+      "minPlayers": 5,
+      "maxPlayers": 10,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.18894,
+      "bayesAverage": 7.03914,
+      "averageWeight": 1.5907,
+      "numWeights": 1605,
+      "mechanics": [
+        "Hidden Roles",
+        "Memory",
+        "Roles with Asymmetric Information",
+        "Simultaneous Action Selection",
+        "Team-Based Game",
+        "Traitor Game",
+        "Voting"
+      ],
+      "categories": [
+        "Bluffing",
+        "Card Game",
+        "Deduction",
+        "Negotiation",
+        "Party Game",
+        "Print & Play",
+        "Science Fiction",
+        "Spies / Secret Agents"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Not Recommended",
+        "4": "Not Recommended",
+        "5": "Recommended",
+        "6": "Recommended",
+        "7": "Best",
+        "8": "Recommended",
+        "9": "Recommended",
+        "10": "Recommended",
+        "10+": "Not Recommended"
+      }
+    },
+    {
+      "id": "181",
+      "itemType": "boardgame",
+      "name": "Risk",
+      "thumbnail": "https://cf.geekdo-images.com/Oem1TTtSgxOghRFCoyWRPw__small/img/5cltSV60oVvjL3Ag_KTJbmTdU6w=/fit-in/200x150/filters:strip_icc()/pic4916782.jpg",
+      "yearPublished": 1959,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 120,
+      "minPlayTime": 120,
+      "maxPlayTime": 120,
+      "average": 5.6094,
+      "bayesAverage": 5.47051,
+      "averageWeight": 2.0609,
+      "numWeights": 2463,
+      "mechanics": [
+        "Area Majority / Influence",
+        "Area Movement",
+        "Dice Rolling",
+        "Hand Management",
+        "Income",
+        "Player Elimination",
+        "Point to Point Movement",
+        "Set Collection",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Territory Building",
+        "Wargame"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "6": "Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "132531",
+      "itemType": "boardgame",
+      "name": "Roll for the Galaxy",
+      "thumbnail": "https://cf.geekdo-images.com/nhoyoLpYPC2b3UiJ5kJ0yg__small/img/KVmexHT6N_fquB1CQl9QRNYCvD0=/fit-in/200x150/filters:strip_icc()/pic1473629.jpg",
+      "yearPublished": 2014,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 45,
+      "minPlayTime": 45,
+      "maxPlayTime": 45,
+      "average": 7.56407,
+      "bayesAverage": 7.40299,
+      "averageWeight": 2.7845,
+      "numWeights": 1007,
+      "mechanics": [
+        "Action Retrieval",
+        "Contracts",
+        "Deck, Bag, and Pool Building",
+        "Dice Rolling",
+        "Die Icon Resolution",
+        "Follow",
+        "Hand Management",
+        "Race",
+        "Simultaneous Action Selection",
+        "Tags",
+        "Tile Placement",
+        "Variable Phase Order",
+        "Variable Player Powers",
+        "Variable Set-up",
+        "Worker Placement with Dice Workers"
+      ],
+      "categories": [
+        "Civilization",
+        "Dice",
+        "Economic",
+        "Science Fiction",
+        "Space Exploration"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "237182",
+      "itemType": "boardgame",
+      "name": "Root",
+      "thumbnail": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__small/img/ACovMZzGGIsBRyEQXFnsT8282NM=/fit-in/200x150/filters:strip_icc()/pic4254509.jpg",
+      "yearPublished": 2018,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 90,
+      "minPlayTime": 60,
+      "maxPlayTime": 90,
+      "average": 8.0715,
+      "bayesAverage": 7.88164,
+      "averageWeight": 3.8404,
+      "numWeights": 2681,
+      "mechanics": [
+        "Action Points",
+        "Action Queue",
+        "Action Retrieval",
+        "Area Majority / Influence",
+        "Area Movement",
+        "Dice Rolling",
+        "Hand Management",
+        "Multi-Use Cards",
+        "Negotiation",
+        "Point to Point Movement",
+        "Race",
+        "Sudden Death Ending",
+        "Take That",
+        "Variable Player Powers",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Animals",
+        "Fantasy",
+        "Negotiation",
+        "Territory Building",
+        "Wargame"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "22245",
+      "itemType": "boardgame",
+      "name": "Royal Visit",
+      "thumbnail": "https://cf.geekdo-images.com/x4s694EfCpt7MtxAwzRDuQ__small/img/YeqqzGqiMeAWOGNZlWUv607i9ZY=/fit-in/200x150/filters:strip_icc()/pic5854330.jpg",
+      "yearPublished": 2006,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 20,
+      "maxPlayTime": 30,
+      "average": 6.71075,
+      "bayesAverage": 6.16769,
+      "averageWeight": 1.6687,
+      "numWeights": 160,
+      "mechanics": [
+        "Hand Management",
+        "Track Movement",
+        "Tug of War"
+      ],
+      "categories": [
+        "Card Game",
+        "Medieval",
+        "Movies / TV / Radio theme"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "811",
+      "itemType": "boardgame",
+      "name": "Rummikub",
+      "thumbnail": "https://cf.geekdo-images.com/LeaLDlTTmeN639MfuflcMw__small/img/CSPEyoFAcA3WwtzDekp3Mfepcek=/fit-in/200x150/filters:strip_icc()/pic2286966.jpg",
+      "yearPublished": 1950,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 60,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "average": 6.5249,
+      "bayesAverage": 6.33591,
+      "averageWeight": 1.7062,
+      "numWeights": 936,
+      "mechanics": [
+        "Set Collection",
+        "Tile Placement"
+      ],
+      "categories": [
+        "Abstract Strategy",
+        "Card Game",
+        "Number"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "157969",
+      "itemType": "boardgame",
+      "name": "Sheriff of Nottingham",
+      "thumbnail": "https://cf.geekdo-images.com/BBgLFKUzr6tcKtlIM2JSFw__small/img/JD5L_XrtkaKINUj8ILZqFMGcTsE=/fit-in/200x150/filters:strip_icc()/pic2075830.jpg",
+      "yearPublished": 2014,
+      "minPlayers": 3,
+      "maxPlayers": 5,
+      "playingTime": 60,
+      "minPlayTime": 60,
+      "maxPlayTime": 60,
+      "average": 7.04608,
+      "bayesAverage": 6.90692,
+      "averageWeight": 1.6596,
+      "numWeights": 852,
+      "mechanics": [
+        "Betting and Bluffing",
+        "Bribery",
+        "Hand Management",
+        "Negotiation",
+        "Open Drafting",
+        "Role Playing",
+        "Set Collection"
+      ],
+      "categories": [
+        "Bluffing",
+        "Card Game",
+        "Humor",
+        "Medieval",
+        "Negotiation",
+        "Novel-based",
+        "Party Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Recommended",
+        "5": "Best",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "296345",
+      "itemType": "boardgame",
+      "name": "Sherlock Holmes Consulting Detective: The Baker Street Irregulars",
+      "thumbnail": "https://cf.geekdo-images.com/demwo7nCkIHbUcFohLwfsQ__small/img/1OnuuguBS4FcheU9o0XLTQoGKj8=/fit-in/200x150/filters:strip_icc()/pic5198810.jpg",
+      "yearPublished": 2020,
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "playingTime": 90,
+      "minPlayTime": 90,
+      "maxPlayTime": 90,
+      "average": 8.17762,
+      "bayesAverage": 6.60903,
+      "averageWeight": 2.2778,
+      "numWeights": 36,
+      "mechanics": [
+        "Cooperative Game",
+        "Deduction",
+        "Narrative Choice / Paragraph",
+        "Storytelling"
+      ],
+      "categories": [
+        "Deduction",
+        "Murder / Mystery",
+        "Novel-based"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Best",
+        "3": "Recommended",
+        "4": "Recommended",
+        "5": "Not Recommended",
+        "6": "Not Recommended",
+        "7": "Not Recommended",
+        "8": "Not Recommended",
+        "8+": "Not Recommended"
+      }
+    },
+    {
+      "id": "113289",
+      "itemType": "boardgame",
+      "name": "Snake Oil",
+      "thumbnail": "https://cf.geekdo-images.com/XSUSI_i20qf3-n07nbfnRg__small/img/pfw5d8ptgmeQa_L4WMOTqgJjNO0=/fit-in/200x150/filters:strip_icc()/pic5075755.jpg",
+      "yearPublished": 2010,
+      "minPlayers": 3,
+      "maxPlayers": 10,
+      "playingTime": 30,
+      "minPlayTime": 20,
+      "maxPlayTime": 30,
+      "average": 6.65334,
+      "bayesAverage": 6.17367,
+      "averageWeight": 1.1275,
+      "numWeights": 102,
+      "mechanics": [
+        "Acting",
+        "Hand Management",
+        "Player Judge",
+        "Storytelling"
+      ],
+      "categories": [
+        "Card Game",
+        "Humor",
+        "Party Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Not Recommended",
+        "4": "Recommended",
+        "5": "Best",
+        "6": "Best",
+        "7": "Recommended",
+        "8": "Recommended",
+        "9": "Not Recommended",
+        "10": "Not Recommended",
+        "10+": "Not Recommended"
+      }
+    },
+    {
+      "id": "148228",
+      "itemType": "boardgame",
+      "name": "Splendor",
+      "thumbnail": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__small/img/KKU_42Uswt4tKCpf1zY5kTzgr-g=/fit-in/200x150/filters:strip_icc()/pic8234167.png",
+      "yearPublished": 2014,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.42072,
+      "bayesAverage": 7.29284,
+      "averageWeight": 1.7747,
+      "numWeights": 2943,
+      "mechanics": [
+        "Contracts",
+        "Open Drafting",
+        "Race",
+        "Set Collection"
+      ],
+      "categories": [
+        "Card Game",
+        "Economic",
+        "Renaissance"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "4+": "Not Recommended"
+      }
+    },
+    {
+      "id": "364073",
+      "itemType": "boardgame",
+      "name": "Splendor Duel",
+      "thumbnail": "https://cf.geekdo-images.com/V1PyFDPNFY4bJFgreLPxmQ__small/img/E0OuG2X4HsbOdCh1uLyZZcMiapQ=/fit-in/200x150/filters:strip_icc()/pic6929347.jpg",
+      "yearPublished": 2022,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "minPlayTime": 30,
+      "maxPlayTime": 30,
+      "average": 7.87564,
+      "bayesAverage": 7.55791,
+      "averageWeight": 2.0261,
+      "numWeights": 421,
+      "mechanics": [
+        "Contracts",
+        "Open Drafting",
+        "Race",
+        "Set Collection"
+      ],
+      "categories": [
+        "Card Game",
+        "Economic",
+        "Renaissance"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "133473",
+      "itemType": "boardgame",
+      "name": "Sushi Go!",
+      "thumbnail": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__small/img/6XF493O0tSyLyZP5ArlcZrOTMXQ=/fit-in/200x150/filters:strip_icc()/pic1900075.jpg",
+      "yearPublished": 2013,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 15,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "average": 6.98126,
+      "bayesAverage": 6.86855,
+      "averageWeight": 1.1642,
+      "numWeights": 1419,
+      "mechanics": [
+        "Closed Drafting",
+        "End Game Bonuses",
+        "Hand Management",
+        "Score-and-Reset Game",
+        "Set Collection",
+        "Simultaneous Action Selection"
+      ],
+      "categories": [
+        "Card Game",
+        "Party Game"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Not Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "167791",
+      "itemType": "boardgame",
+      "name": "Terraforming Mars",
+      "thumbnail": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__small/img/BTxqxgYay5tHJfVoJ2NF5g43_gA=/fit-in/200x150/filters:strip_icc()/pic3536616.jpg",
+      "yearPublished": 2016,
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "playingTime": 120,
+      "minPlayTime": 120,
+      "maxPlayTime": 120,
+      "average": 8.33453,
+      "bayesAverage": 8.18338,
+      "averageWeight": 3.2726,
+      "numWeights": 4669,
+      "mechanics": [
+        "Closed Drafting",
+        "Contracts",
+        "End Game Bonuses",
+        "Hand Management",
+        "Hexagon Grid",
+        "Income",
+        "Solo / Solitaire Game",
+        "Tags",
+        "Take That",
+        "Tile Placement",
+        "Turn Order: Progressive",
+        "Variable Player Powers",
+        "Variable Set-up"
+      ],
+      "categories": [
+        "Civilization",
+        "Economic",
+        "Environmental",
+        "Industry / Manufacturing",
+        "Science Fiction",
+        "Space Exploration",
+        "Territory Building"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "5": "Not Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "9209",
+      "itemType": "boardgame",
+      "name": "Ticket to Ride",
+      "thumbnail": "https://cf.geekdo-images.com/kdWYkW-7AqG63HhqPL6ekA__small/img/5G46jv8MFh_BfX67iMSouTMhKxc=/fit-in/200x150/filters:strip_icc()/pic8937637.jpg",
+      "yearPublished": 2004,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 60,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "average": 7.38535,
+      "bayesAverage": 7.26117,
+      "averageWeight": 1.8193,
+      "numWeights": 5231,
+      "mechanics": [
+        "Connections",
+        "Contracts",
+        "End Game Bonuses",
+        "Hand Management",
+        "Network and Route Building",
+        "Open Drafting",
+        "Push Your Luck",
+        "Set Collection"
+      ],
+      "categories": [
+        "Trains"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "14996",
+      "itemType": "boardgame",
+      "name": "Ticket to Ride: Europe",
+      "thumbnail": "https://cf.geekdo-images.com/EQJZDO1Jq8KL-HxmWLwL-Q__small/img/XE-BFNwHZ0NZVko1pCj3gdFaGxY=/fit-in/200x150/filters:strip_icc()/pic9580918.jpg",
+      "yearPublished": 2005,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 60,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "average": 7.52296,
+      "bayesAverage": 7.39445,
+      "averageWeight": 1.9153,
+      "numWeights": 4213,
+      "mechanics": [
+        "Connections",
+        "Contracts",
+        "End Game Bonuses",
+        "Hand Management",
+        "Network and Route Building",
+        "Open Drafting",
+        "Push Your Luck",
+        "Set Collection"
+      ],
+      "categories": [
+        "Trains"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "24439",
+      "itemType": "boardgameexpansion",
+      "name": "Ticket to Ride: USA 1910",
+      "thumbnail": "https://cf.geekdo-images.com/JMC_eP625nO1t_uI9HoQ7g__small/img/3_K2lD007FGiRNsD7qvhOXO1roM=/fit-in/200x150/filters:strip_icc()/pic144599.jpg",
+      "yearPublished": 2006,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 60,
+      "minPlayTime": 30,
+      "maxPlayTime": 60,
+      "average": 7.99327,
+      "bayesAverage": 7.52882,
+      "averageWeight": 1.8909,
+      "numWeights": 651,
+      "mechanics": [
+        "Hand Management",
+        "Network and Route Building",
+        "Open Drafting",
+        "Set Collection"
+      ],
+      "categories": [
+        "Expansion for Base-game",
+        "Trains"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Recommended",
+        "4": "Best",
+        "5": "Recommended",
+        "5+": "Not Recommended"
+      }
+    },
+    {
+      "id": "434654",
+      "itemType": "boardgame",
+      "name": "Toy Battle",
+      "thumbnail": "https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__small/img/2Gft8rEmdaQW1YJX5DyPX0uWyoM=/fit-in/200x150/filters:strip_icc()/pic8589750.jpg",
+      "yearPublished": 2025,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTime": 15,
+      "minPlayTime": 15,
+      "maxPlayTime": 15,
+      "average": 7.82529,
+      "bayesAverage": 7.14108,
+      "averageWeight": 1.4698,
+      "numWeights": 149,
+      "mechanics": [
+        "Area Majority / Influence",
+        "Multiple Maps",
+        "Sudden Death Ending",
+        "Zone of Control"
+      ],
+      "categories": [
+        "Wargame"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Best",
+        "2+": "Not Recommended"
+      }
+    },
+    {
+      "id": "128621",
+      "itemType": "boardgame",
+      "name": "Viticulture",
+      "thumbnail": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__small/img/udscIXtuApQ6rFYHjfAM5zMKfFs=/fit-in/200x150/filters:strip_icc()/pic2619743.jpg",
+      "yearPublished": 2013,
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "playingTime": 90,
+      "minPlayTime": 90,
+      "maxPlayTime": 90,
+      "average": 7.47265,
+      "bayesAverage": 7.18129,
+      "averageWeight": 2.9506,
+      "numWeights": 486,
+      "mechanics": [
+        "Contracts",
+        "Hand Management",
+        "Income",
+        "Race",
+        "Turn Order: Progressive",
+        "Worker Placement"
+      ],
+      "categories": [
+        "Economic",
+        "Farming"
+      ],
+      "playerCountPoll": {
+        "1": "Not Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Best",
+        "5": "Recommended",
+        "6": "Not Recommended",
+        "6+": "Not Recommended"
+      }
+    },
+    {
+      "id": "233867",
+      "itemType": "boardgame",
+      "name": "Welcome To...",
+      "thumbnail": "https://cf.geekdo-images.com/g4XmxyKhNVdhC3QPd1purQ__small/img/e3bCyIvM1IOGFYnKGj2jIn5mbKY=/fit-in/200x150/filters:strip_icc()/pic3761012.jpg",
+      "yearPublished": 2018,
+      "minPlayers": 1,
+      "maxPlayers": 100,
+      "playingTime": 25,
+      "minPlayTime": 25,
+      "maxPlayTime": 25,
+      "average": 7.50607,
+      "bayesAverage": 7.34921,
+      "averageWeight": 1.8427,
+      "numWeights": 661,
+      "mechanics": [
+        "Bingo",
+        "Contracts",
+        "End Game Bonuses",
+        "Multi-Use Cards",
+        "Paper-and-Pencil",
+        "Pattern Building",
+        "Simultaneous Action Selection",
+        "Solo / Solitaire Game"
+      ],
+      "categories": [
+        "City Building"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Best",
+        "5": "Recommended",
+        "6": "Recommended",
+        "7": "Recommended",
+        "8": "Recommended",
+        "9": "Recommended",
+        "10": "Recommended",
+        "11": "Not Recommended",
+        "12": "Not Recommended",
+        "13": "Not Recommended",
+        "14": "Not Recommended",
+        "15": "Not Recommended",
+        "16": "Not Recommended",
+        "17": "Not Recommended",
+        "18": "Not Recommended",
+        "19": "Not Recommended",
+        "20": "Not Recommended",
+        "21": "Not Recommended",
+        "22": "Not Recommended",
+        "23": "Not Recommended",
+        "24": "Not Recommended",
+        "25": "Not Recommended",
+        "26": "Not Recommended",
+        "27": "Not Recommended",
+        "28": "Not Recommended",
+        "29": "Not Recommended",
+        "30": "Not Recommended",
+        "30+": "Not Recommended"
+      }
+    },
+    {
+      "id": "266192",
+      "itemType": "boardgame",
+      "name": "Wingspan",
+      "thumbnail": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__small/img/VNToqgS2-pOGU6MuvIkMPKn_y-s=/fit-in/200x150/filters:strip_icc()/pic4458123.jpg",
+      "yearPublished": 2019,
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "playingTime": 70,
+      "minPlayTime": 40,
+      "maxPlayTime": 70,
+      "average": 7.99785,
+      "bayesAverage": 7.84484,
+      "averageWeight": 2.4813,
+      "numWeights": 3763,
+      "mechanics": [
+        "Action Queue",
+        "Dice Rolling",
+        "End Game Bonuses",
+        "Hand Management",
+        "Once-Per-Game Abilities",
+        "Open Drafting",
+        "Set Collection",
+        "Solo / Solitaire Game",
+        "Turn Order: Progressive"
+      ],
+      "categories": [
+        "Animals",
+        "Card Game",
+        "Educational"
+      ],
+      "playerCountPoll": {
+        "1": "Recommended",
+        "2": "Recommended",
+        "3": "Best",
+        "4": "Recommended",
+        "5": "Not Recommended",
+        "5+": "Not Recommended"
+      }
+    }
+  ]
+}
